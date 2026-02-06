@@ -24,7 +24,7 @@ struct ContentView: View {
                     showsheet = true
                     
                 } label: {
-                    Text("show more")
+                    Text("show Details")
                 }
 
                 

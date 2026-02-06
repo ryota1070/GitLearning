@@ -11,6 +11,7 @@
 		9215A5A22F3546B000F8D6AA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9215A5A12F3546B000F8D6AA /* ContentView.swift */; };
 		9215A5A42F3546B100F8D6AA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9215A5A32F3546B100F8D6AA /* Assets.xcassets */; };
 		9215A5A72F3546B100F8D6AA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9215A5A62F3546B100F8D6AA /* Preview Assets.xcassets */; };
+		9215A5AE2F36780000F8D6AA /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9215A5AD2F36780000F8D6AA /* DetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +20,7 @@
 		9215A5A12F3546B000F8D6AA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		9215A5A32F3546B100F8D6AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9215A5A62F3546B100F8D6AA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9215A5AD2F36780000F8D6AA /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +55,7 @@
 			children = (
 				9215A59F2F3546B000F8D6AA /* GItLearningApp.swift */,
 				9215A5A12F3546B000F8D6AA /* ContentView.swift */,
+				9215A5AD2F36780000F8D6AA /* DetailView.swift */,
 				9215A5A32F3546B100F8D6AA /* Assets.xcassets */,
 				9215A5A52F3546B100F8D6AA /* Preview Content */,
 			);
@@ -138,6 +141,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				9215A5A22F3546B000F8D6AA /* ContentView.swift in Sources */,
+				9215A5AE2F36780000F8D6AA /* DetailView.swift in Sources */,
 				9215A5A02F3546B000F8D6AA /* GItLearningApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

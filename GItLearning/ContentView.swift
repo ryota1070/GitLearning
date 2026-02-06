@@ -8,6 +8,9 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    @State var showsheet = false
+    
     var body: some View {
         NavigationStack {
             VStack {
@@ -16,9 +19,19 @@ struct ContentView: View {
                 } label: {
                     Text("Git Learning App")
                 }
+                Divider()
+                Button {
+                    showsheet = true
+                    
+                } label: {
+                    Text("sheet")
+                }
 
                 
             }
+            .sheet(isPresented: $showsheet, content: {
+                DetailView()
+            })
             .padding()
         }
     }

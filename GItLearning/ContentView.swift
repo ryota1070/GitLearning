@@ -10,15 +10,17 @@ import SwiftUI
 struct ContentView: View {
     
     @State var showsheet = false
+    @State var showNavigation = false
     
     var body: some View {
         NavigationStack {
             VStack {
-                NavigationLink {
-                    DetailView()
+                Button {
+                    showNavigation = true
                 } label: {
                     Text("Git Learning App")
                 }
+
                 Divider()
                 Button {
                     showsheet = true
@@ -29,10 +31,13 @@ struct ContentView: View {
 
                 
             }
+            .padding()
             .sheet(isPresented: $showsheet, content: {
                 DetailView()
             })
-            .padding()
+            .navigationDestination(isPresented: $showNavigation) {
+                DetailView()
+            }
         }
     }
 }
